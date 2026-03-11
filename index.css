@@ -1,0 +1,227 @@
+body {
+      background-color: #fafafa;
+      font-family: Arial, sans-serif;
+      color: #262626;
+    }
+
+    .page-wrapper {
+      min-height: 100vh;
+      padding: 2rem 1rem;
+    }
+
+    .preview-panel {
+      position: relative;
+      max-width: 420px;
+      margin: auto;
+    }
+
+    .phone-frame {
+      background: #fff;
+      border: 10px solid #111;
+      border-radius: 2rem;
+      padding: 1rem;
+      box-shadow: 0 20px 40px rgba(0, 0, 0, 0.12);
+    }
+
+    .screen {
+      border-radius: 1.2rem;
+      overflow: hidden;
+      background: linear-gradient(180deg, #fdf2f8, #eff6ff);
+      min-height: 620px;
+      position: relative;
+      padding: 1rem;
+    }
+
+    .story-row {
+      display: flex;
+      gap: 0.75rem;
+      margin-bottom: 1rem;
+    }
+
+    .story {
+      width: 52px;
+      height: 52px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, #f59e0b, #ec4899, #8b5cf6);
+      padding: 3px;
+      flex-shrink: 0;
+    }
+
+    .story-inner {
+      width: 100%;
+      height: 100%;
+      border-radius: 50%;
+      background: #fff;
+    }
+
+    .mock-post {
+      background: #fff;
+      border-radius: 1.25rem;
+      padding: 0.9rem;
+      box-shadow: 0 10px 20px rgba(0, 0, 0, 0.06);
+    }
+
+    .mock-header {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      margin-bottom: 0.85rem;
+    }
+
+    .avatar {
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, #60a5fa, #a78bfa);
+    }
+
+    .line {
+      height: 10px;
+      border-radius: 999px;
+      background: #e5e7eb;
+      margin-bottom: 0.5rem;
+    }
+
+    .line.sm { width: 35%; }
+    .line.md { width: 60%; }
+    .line.lg { width: 100%; }
+
+    .mock-image {
+      height: 280px;
+      border-radius: 1rem;
+      background: linear-gradient(135deg, #dbeafe, #fce7f3, #ede9fe);
+      margin: 0.85rem 0;
+    }
+
+    .floating-card {
+      position: absolute;
+      right: -30px;
+      bottom: 40px;
+      background: #fff;
+      border-radius: 1rem;
+      padding: 0.9rem 1rem;
+      box-shadow: 0 16px 30px rgba(0, 0, 0, 0.12);
+      width: 180px;
+    }
+
+    .login-panel {
+      max-width: 360px;
+      width: 100%;
+      margin: auto;
+    }
+
+    .login-card,
+    .signup-card {
+      background: #fff;
+      border: 1px solid #dbdbdb;
+      border-radius: 0.5rem;
+    }
+
+    .login-card {
+      padding: 2.25rem 2rem;
+    }
+
+    .signup-card {
+      padding: 1rem;
+      margin-top: 0.75rem;
+      text-align: center;
+      font-size: 0.95rem;
+    }
+
+    .brand {
+      font-size: 2.1rem;
+      font-weight: 700;
+      text-align: center;
+      margin-bottom: 1.75rem;
+      letter-spacing: 0.5px;
+    }
+
+    .form-control {
+      background-color: #fafafa;
+      font-size: 0.9rem;
+      padding: 0.75rem 0.9rem;
+    }
+
+    .form-control:focus {
+      background-color: #fff;
+      box-shadow: none;
+      border-color: #adb5bd;
+    }
+
+    .btn-login {
+      font-weight: 600;
+      padding: 0.6rem 1rem;
+    }
+
+    .divider {
+      display: flex;
+      align-items: center;
+      text-align: center;
+      color: #8e8e8e;
+      font-size: 0.8rem;
+      font-weight: 700;
+      margin: 1.25rem 0;
+    }
+
+    .divider::before,
+    .divider::after {
+      content: "";
+      flex: 1;
+      border-bottom: 1px solid #dbdbdb;
+    }
+
+    .divider::before {
+      margin-right: 0.75rem;
+    }
+
+    .divider::after {
+      margin-left: 0.75rem;
+    }
+
+    .alt-login {
+      text-align: center;
+      margin-bottom: 1rem;
+    }
+
+    .forgot-link,
+    .signup-link,
+    .alt-link {
+      text-decoration: none;
+    }
+
+    .forgot-link {
+      font-size: 0.85rem;
+    }
+
+    .app-links {
+      text-align: center;
+      margin-top: 1.5rem;
+    }
+
+    .store-badge {
+      display: inline-block;
+      padding: 0.7rem 1rem;
+      border: 1px solid #dbdbdb;
+      border-radius: 0.75rem;
+      background: #fff;
+      font-size: 0.9rem;
+      font-weight: 600;
+      min-width: 140px;
+    }
+
+    .footer-links {
+      text-align: center;
+      margin-top: 2rem;
+      font-size: 0.85rem;
+      color: #8e8e8e;
+    }
+
+    @media (max-width: 991.98px) {
+      .preview-panel {
+        display: none;
+      }
+
+      .page-wrapper {
+        padding: 2rem 0.75rem;
+      }
+    }
